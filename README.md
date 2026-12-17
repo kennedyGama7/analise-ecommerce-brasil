@@ -76,4 +76,4 @@ jupyter notebook analise_ecommerce.ipynb
 
 ---
 
-Feito por **[João Kennedy Gama](https://www.linkedin.com/in/jo%C3%A3o-kennedy-gama/)** · estudante de Tecnologia em Informática para Negócios (FATEC Mauá)
+Feito por **[João Kennedy Gama](https://www.linkedin.com/in/kennedygama/)** · estudante de Tecnologia em Informática para Negócios (FATEC Mauá)
