@@ -70,6 +70,13 @@ jupyter notebook analise_ecommerce.ipynb
 └── requirements.txt
 ```
 
+## 🚀 Próximos passos
+
+- Testar estatisticamente se a diferença de nota entre pedidos no prazo e atrasados é significativa (ex.: teste de Mann-Whitney).
+- Criar um modelo simples (regressão logística) para prever se um pedido vai receber nota baixa (1 ou 2) a partir do prazo de entrega, do frete e do estado.
+- Medir quanto o frete pesa no valor do pedido em cada região e se isso também afeta a satisfação.
+- Levar as principais métricas para um dashboard interativo (veja o [dashboard-ecommerce-streamlit](https://github.com/kennedyGama7/dashboard-ecommerce-streamlit)).
+
 ## 📚 Dados
 
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle, licença CC BY-NC-SA 4.0). Dados reais e anonimizados.
